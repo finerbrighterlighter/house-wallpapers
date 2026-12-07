@@ -1,0 +1,45 @@
+Licences for this repository
+============================
+
+1. Code
+   Files: make.py, bold.py, places.py, marks.py, tests/, tools/
+   MIT License
+
+   Copyright (c) 2026 Htun Teza
+
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this software and associated documentation files (the "Software"), to deal
+   in the Software without restriction, including without limitation the rights
+   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   copies of the Software, and to permit persons to whom the Software is
+   furnished to do so, subject to the following conditions:
+
+   The above copyright notice and this permission notice shall be included in all
+   copies or substantial portions of the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
+
+2. Wallpapers and README images
+   Files: wallpapers/, media/
+   The wallpapers and the README images contain the wordmark, the logo duck and
+   the lockup from the house-style repository. Those marks are all rights
+   reserved, Htun Teza. You may use the wallpapers on your own screens. No
+   licence is granted to redistribute, sell or change the wallpapers, or to use
+   the marks in any other way.
+
+3. Docs
+   Files: README.md
+   Copyright (c) 2026 Htun Teza. Licensed under Creative Commons Attribution
+   4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+4. Font
+   Files: fonts/
+   Atkinson Hyperlegible Next, Copyright 2020-2024 The Atkinson Hyperlegible
+   Next Project Authors.
+   SIL Open Font License 1.1, see fonts/OFL-Atkinson.txt.

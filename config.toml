@@ -1,0 +1,37 @@
+# Place line for the "place" style: the city name only (owner, 2026-12-07). Change it after a move, then run make.py.
+place = "TRONDHEIM"
+
+# Field line for the split and letterpress styles (split sets it in capitals).
+field = "Epidemiology · Data · Research"
+
+# Caption for the fjord style: the city name only (owner, 2026-12-07).
+fjord_night = "TRONDHEIM"
+fjord_day = "TRONDHEIM"
+
+# Desktop wallpaper pair for a light/dark theme switcher.
+# make.py install copies the two desktop PNGs to dest.
+[follow]
+light = "crop-navy"
+dark = "crop-dark"
+dest = "~/Pictures/Wallpapers"
+
+# Corner captions for the place scenes: the city name only (owner, 2026-12-07).
+[scenes.bangkok]
+night = "BANGKOK"
+day = "BANGKOK"
+
+[scenes.yangon]
+night = "YANGON"
+day = "YANGON"
+
+[scenes.mandalay]
+night = "MANDALAY"
+day = "MANDALAY"
+
+[scenes.bagan]
+night = "BAGAN"
+day = "BAGAN"
+
+[scenes.pyinmana]
+night = "PYINMANA"
+day = "PYINMANA"
