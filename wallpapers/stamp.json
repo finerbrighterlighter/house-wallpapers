@@ -1,7 +1,7 @@
 {
  "format": "stamp/1",
  "source": "house-wallpapers",
- "hash": "5b4edd41edd5a1c4",
+ "hash": "c14c9a6eb0eb3d64",
  "count": 604,
  "items": {
   "desktop/png/bagan-dark.png": "957d7c831701454d",
@@ -611,7 +611,7 @@
  },
  "inputs": {
   "house-style": {
-   "hash": "087ed4a39c2845d3",
+   "hash": "33a9852f40d04282",
    "from": "~/Sandbox/house_style/stamp.json"
   }
  }
